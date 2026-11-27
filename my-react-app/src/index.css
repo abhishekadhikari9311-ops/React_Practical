@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-div{
+    background-color: red;
+    height: 100vh;
+    padding: 15px;
+    margin: 20px;
+}
+
+h1{
+    background-color: purple;
+    padding: 10px;
+}
